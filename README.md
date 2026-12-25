@@ -15,4 +15,4 @@ Then open <http://localhost:8000>.
 ## Validation
 
 The project targets modern browsers and has no package-manager dependencies. GitHub Actions
-checks the JavaScript syntax with Node.js 24 and verifies that the referenced static assets exist.
+checks the JavaScript syntax with Node.js 26 and verifies that the referenced static assets exist.
